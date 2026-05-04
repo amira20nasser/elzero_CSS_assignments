@@ -1,0 +1,61 @@
+/* div {
+    text-transform: capitalize;
+    padding: 16px;
+    margin-top: 16px;
+}
+
+.parent {
+    background-color: #F2F2F4;
+    width: 500px;
+    height: 200px;
+    margin: 100px auto;
+    text-align: center;
+    transition: margin 0.5s;
+}
+
+.child {
+    background-color: #DEDEDC;
+    transition: margin 0.5s;
+    transition-delay: 0.5s;
+}
+
+.parent:hover {
+    margin-top: 50px;
+}
+
+.parent:hover .child {
+    margin-top: 50px;
+
+} */
+
+/* div {
+    width: 400px;
+    margin: 16px auto;
+    text-align: center;
+    font-size: 20px !important;
+    color: #00000000 !important;
+    font-weight: bold;
+    background-color: #EEE !important;
+    border: none !important;
+}
+
+div::before {
+    content: "Elzero";
+    color: #000;
+    position: absolute;
+} */
+
+
+:root {
+    --mainColor: #009688;
+    --mainPadding: 10px;
+}
+
+div {
+    color: var(--mainColor, red);
+    border: 2px solid var(--mainColor, black);
+    width: 300px;
+    padding: var(--mainPadding, 16px);
+    margin: 16px auto;
+    font-weight: 500;
+}

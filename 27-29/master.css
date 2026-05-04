@@ -1,0 +1,61 @@
+/* .full-width,
+.third,
+.half,
+.quarter {
+    background-color: #dddddd;
+    padding: 15px 0;
+    margin: 15px 0 0 0;
+    margin-right: 15px;
+    margin-left: 15px;
+    float: left;
+}
+
+.parent {
+    width: 300px;
+    text-align: center;
+    background-color: #eeeeee;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.full-width {
+    width: calc(100% - 30px);
+}
+
+.third {
+    width: calc((100%/3) - 30px);
+
+}
+
+.half {
+    width: calc((100%/2) - 30px);
+
+}
+
+.quarter {
+    width: calc((100%/4) - 30px);
+    margin-bottom: 15px;
+}
+
+.clear {
+    clear: both;
+} */
+
+
+div {
+    margin: 20px auto;
+    width: 300px;
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 20px;
+    background-color: rgb(212, 212, 212);
+    color: black;
+}
+
+.one {
+    background-color: rgb(212 212 212/0.1);
+}
+
+.two {
+    opacity: 0.1;
+}

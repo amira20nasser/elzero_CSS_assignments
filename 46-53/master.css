@@ -1,0 +1,266 @@
+/* div {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #EEE;
+    color: #FF380E;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 30px auto;
+    box-shadow: 5px 0px #FF380E, -5px 0px #03A9F4;
+} */
+
+/* * {
+    box-sizing: border-box;
+}
+
+.parent {
+    width: 600px;
+    height: 300px;
+
+    background-color: #EEE;
+
+    display: flex;
+    justify-content: space-between;
+    align-content: space-between;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+.child {
+    background-color: #FF380E;
+    color: white;
+    text-align: center;
+    width: calc(100% / 3 - 10px);
+    padding: 10px;
+} */
+
+/***
+
+* {
+    box-sizing: border-box;
+}
+
+.parent {
+    width: 600px;
+    height: 300px;
+
+    padding: 10px;
+
+    background-color: #EEE;
+
+
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    flex-wrap: wrap-reverse;
+}
+
+.parent div {
+    background-color: #607D8B;
+    color: white;
+    text-align: center;
+    width: calc(100% / 3 - 10px);
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.one {
+    order: 1;
+    align-self: baseline;
+}
+
+.two {
+    align-self: stretch;
+    order: 2;
+}
+
+.three {
+    align-self: flex-end;
+    order: 5;
+}
+
+.four {
+    align-self: stretch;
+    order: 4;
+}
+
+.five {
+    align-self: stretch;
+    order: 3;
+}
+
+.six {
+    align-self: stretch;
+    order: 6;
+} */
+
+
+/* * {
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.parent {
+    width: 600px;
+    height: 300px;
+
+    padding: 10px;
+    margin: 10px auto;
+    background-color: #EEE;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.parent div {
+    background-color: #009688;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-basis: calc(100% / 3);
+}
+
+.two {
+    align-self: flex-start;
+    width: 50%;
+} */
+
+/* * {
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.parent {
+    width: 600px;
+    height: 300px;
+
+    padding: 16px;
+    margin: 10px auto;
+    background-color: #EEE;
+    color: white;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.parent div {
+    background-color: #009688;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-basis: calc(100% / 4 - 46px);
+    height: 50%;
+}
+
+.four {
+    order: 1;
+    align-self: flex-end;
+}
+
+.one {
+    order: 2;
+    align-self: flex-start;
+}
+
+.two {
+    order: 3;
+    align-self: flex-end;
+}
+
+.three {
+    order: 4;
+    align-self: flex-start;
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    height: 100%;
+}
+
+:root {
+    --background-color: #EEE;
+    --body-color: #DDD;
+    --padding: 10px;
+}
+
+.page {
+    background-color: var(--background-color);
+    padding: var(--padding);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo,
+.links {
+    padding: var(--padding);
+    background-color: var(--body-color);
+}
+
+.logo {
+    flex: 1;
+    text-align: center;
+    margin-right: 10px;
+}
+
+.links {
+    list-style: none;
+    display: flex;
+    flex: 9;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.main-area {
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    flex: 1;
+}
+
+.content {
+    background-color: var(--body-color);
+    flex: 7;
+    padding: var(--padding);
+    margin-right: 10px;
+}
+
+.sidebar {
+    background-color: var(--body-color);
+    flex: 3;
+    padding: var(--padding);
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--body-color);
+    padding: var(--padding);
+}

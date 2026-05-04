@@ -1,0 +1,68 @@
+/* p {
+    color: black;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+
+    text-shadow: 2px 2px red, 4px 4px blue, 6px 6px violet;
+} */
+
+/* .one {
+    font-variant: small-caps;
+    text-transform: uppercase;
+}
+
+.two {
+    text-transform: capitalize;
+}
+
+.three {
+    text-transform: lowercase;
+} */
+
+/* div {
+    padding: 15px;
+    width: 400px;
+
+    background-color: cornsilk;
+    word-break: break-word;
+} */
+
+
+/* div {
+    padding: 15px;
+    width: 400px;
+
+    background-color: cornsilk;
+
+    overflow: hidden;
+    white-space: nowrap;
+
+} */
+
+/* div {
+    padding: 15px;
+    width: 400px;
+
+    background-color: cornsilk;
+
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+} */
+
+a {
+    text-decoration: none;
+    text-transform: capitalize;
+    text-align: center;
+    font-size: 40px;
+    color: white;
+    background-color: #009688;
+    border-bottom: 10px solid #3b6f64;
+
+    padding: 15px;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+}

@@ -1,0 +1,53 @@
+/* div {
+    display: inline-block;
+    border-width: 4px;
+    outline: 4px solid black;
+    border-style: solid;
+    margin-right: 10px;
+    padding: 10px;
+}
+
+.shape-1 {
+    border-color: red;
+}
+
+.shape-2 {
+    border-color: blue green;
+}
+
+.shape-3 {
+    border-color: red green blue yellow;
+    border-style: dashed;
+} */
+
+.element {
+    width: 400px;
+    padding: 32px;
+
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: rgb(210, 208, 208);
+    position: relative;
+}
+
+.element::before {
+    content: "";
+    width: 6px;
+    height: 64px;
+    position: absolute;
+    left: 15px;
+    top: 16px;
+}
+
+.element-1::before {
+    background-color: brown;
+}
+
+.element-2 {
+    visibility: hidden;
+}
+
+.element-3::before {
+    background-color: rgb(27, 135, 121);
+}
